@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ffb6c1,
+        #ffe4a1,
+        #b5ead7,
+        #c7ceea
+    );
+}
+
+.card {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #ff6b81;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+h1 {
+    font-size: 30px;
+    color: #ff6b81;
+    margin-bottom: 20px;
+}
+
+#countdown {
+    font-size: 23px;
+    font-weight: bold;
+    color: #555;
+    margin: 15px 0 25px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 6px;
+    border: none;
+    border-radius: 25px;
+    background: #ff7b94;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff5275;
+    transform: scale(1.04);
+}
+
+#message {
+    display: none;
+    position: relative;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff8fa;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.7;
+    color: #555;
+    animation: fadeIn 0.5s ease;
+}
+
+#message h2,
+#message h3 {
+    text-align: center;
+    color: #ff6b81;
+    margin: 15px 0;
+}
+
+#message p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+    font-weight: bold;
+    color: #ff6b81;
+}
+
+.close-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.close-btn {
+    background: #ff7b94;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    background: #ff5275;
+    transform: scale(1.04);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
